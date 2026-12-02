@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #09090b;
+    color: #f5f5f0;
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+/* Subtelne ziarno fotograficzne nadające głębi editorial */
+.film-grain {
+  background-image: radial-gradient(rgba(245, 245, 240, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
